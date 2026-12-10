@@ -1,4 +1,4 @@
-# BRAVE MODS — Portal institucional
+# Brave Mods — Portal institucional
 
 Site estático em HTML, CSS e JavaScript, pronto para publicação no GitHub Pages.
 
