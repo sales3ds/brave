@@ -6,6 +6,6 @@ window.BRAVE_CONFIG = {
   corEscura: "#E63D0A",
   corClara: "#FF8A52",
   discord: "https://discord.gg/AaUcWMQy6f",
-  email: "SEU-EMAIL@EXEMPLO.COM",
+  email: "bravemods@gmail.com",
   ultimaAtualizacao: "10/12/2026"
 };
